@@ -6,10 +6,6 @@
 - Özhan Gebeşoğlu — 23430070056
 - Seyit Can Göroğlu
 
-> Aynı ders kapsamında farklı bir ekibin **Türkçe Fatura/Makbuz OCR** projesi
-> `../fatura-ocr/` dizininde mevcuttur (Eren Kamil Göksel · Burak Sağlam · Mehmet Safi Ceylan).
-> İki proje birlikte: deep learning (YOLO) + klasik DGÇ (Canny, Hough, Sauvola, regex).
-
 ---
 
 ## 📌 Problem Tanımı
@@ -156,9 +152,9 @@ T4 GPU'da fine-tune edildi (50 epoch, en iyi sonuç epoch 26).
 
 - **17 Mayıs (Pazar):** Repo kurulum + detector + distance + Streamlit ✅
 - **18 Mayıs (Pazartesi):** maadaa.ai dashcam subset + COCO128 birleştirme ✅
-- **19 Mayıs (Salı):** **Demo gösterimi** 🎯 + **2. proje (fatura-ocr) iskeleti** ✅
-- **20-25 Mayıs:** Custom training (89 → 1500+ veri), MiDaS karşılaştırması, metrik raporu
-- **26 Mayıs:** **Final sunum** 🎯 (her iki proje birlikte)
+- **19 Mayıs (Salı):** **Demo gösterimi** 🎯
+- **20-25 Mayıs:** Custom training (YOLO11m, 7 sınıf), metrik raporu
+- **26 Mayıs:** **Final sunum** 🎯
 
 > **Veri evrimi notu:** Başlangıçta BDD100K, sonra maadaa.ai + COCO128 denendi; nihai
 > sürümde **COCO-2017 7-sınıf subset (FiftyOne) + Roboflow Universe dashcam** kombinasyonuna
