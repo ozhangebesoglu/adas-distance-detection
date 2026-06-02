@@ -177,3 +177,14 @@ T4 GPU'da fine-tune edildi (50 epoch, en iyi sonuç epoch 26).
 - Berkeley DeepDrive — BDD100K: https://bdd-data.berkeley.edu/
 - Hartley & Zisserman, *Multiple View Geometry in Computer Vision* (Pinhole modeli)
 - Ranftl et al., *Towards Robust Monocular Depth Estimation* (MiDaS)
+
+## 📄 Lisans
+
+Bu proje **GNU General Public License v3.0 (GPL-3.0)** ile lisanslanmıştır — bkz. [LICENSE](LICENSE).
+
+- Kodu görebilir, kullanabilir, değiştirebilir ve dağıtabilirsiniz.
+- Ancak **türev çalışmalar da GPL-3.0 (açık kaynak) olmak zorundadır** — bu proje
+  kapalı-kaynak/tescilli bir ticari ürüne gömülemez (copyleft).
+- Yazılım "olduğu gibi", garanti olmaksızın sağlanır.
+
+© 2026 Özhan Gebeşoğlu · Seyit Can Göroğlu — Mersin Üniversitesi Erdemli UTBYO
