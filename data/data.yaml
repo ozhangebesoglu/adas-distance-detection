@@ -1,0 +1,12 @@
+# ADAS 7-Sınıf Birleşik Dataset (Colab'da üretildi)
+# Kaynaklar: COCO-2017 trafik subset (FiftyOne) + Roboflow Universe dashcam
+#            (woxsen-university-sg474/adas-qcgfg/v2, 7-sınıfa remap)
+# NOT: Asıl eğitim verisi Colab'da /content/adas_data altında üretilir; bu dosya
+#      sınıf tanımının yerel referansıdır (detector.py / distance.py ile uyumlu 7 sınıf).
+
+path: /home/ozhan/Sistem/Okul/DijitalGoruntu/adas-distance-detection/data
+train: images/train
+val: images/val
+
+nc: 7
+names: ['person', 'bicycle', 'car', 'motorcycle', 'bus', 'truck', 'traffic light']

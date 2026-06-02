@@ -1,0 +1,12 @@
+# Streamlit açık/temiz tema — beyaz zemin, yumuşak gri kartlar, tek mavi vurgu (gradient yok).
+# Anahtarlar Streamlit 1.32+ docs ile doğrulandı (docs.streamlit.io/.../config.toml#theme).
+[theme]
+base = "light"
+primaryColor = "#1A73E8"              # Google Blue — yüksek kontrast vurgu (WCAG AA)
+backgroundColor = "#FFFFFF"            # ana zemin: beyaz
+secondaryBackgroundColor = "#F1F3F4"   # sidebar / widget zemini: yumuşak gri
+textColor = "#1F1F1F"                  # koyu gri metin (saf siyah değil → daha yumuşak)
+font = "sans-serif"
+baseRadius = "medium"                  # hafif yuvarlatılmış köşeler
+borderColor = "#DADCE0"                # Material gri kenarlık
+showWidgetBorder = true

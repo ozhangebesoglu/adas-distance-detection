@@ -1,0 +1,30 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Eğitim çıktıları (Colab'da üretilir; sonuç grafikleri docs/ altında tutulur)
+runs/
+
+# Yerel/üretilen dataset görüntü+etiketleri (asıl veri Colab'da üretilir, bkz. docs/IMPLEMENTATION_PLAN.md)
+data/images/
+data/labels/
+
+# Araç/test artefaktları
+.playwright-mcp/
+*.zip
+
+# Kazara oluşmuş boş/geçici dosyalar (shell misfire)
+/10000
+/=8.3.0
+/[]
+/Google
+/setTimeout
+/NewClasses.plist
+/images.jpg
+/Test_iceriden_yedek.jpg
+
+# OS
+.DS_Store

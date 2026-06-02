@@ -1,0 +1,17 @@
+# =========================================================
+# ADAS Projesi - Bağımlılıklar
+# =========================================================
+# Neden bu paketler?
+# - ultralytics: YOLOv8/v11 modelleri için resmi paket. Pretrained ağırlıkları otomatik indirir.
+# - opencv-python: Görüntü işleme (bbox çizimi, renk dönüşümü, video frame okuma).
+# - streamlit: Web arayüzü. Pure Python ile dashboard yazmaya izin verir.
+# - numpy: Tüm array işlemleri için (cv2 ve ultralytics zaten zorunlu kılıyor).
+# - Pillow: Streamlit'in yüklediği dosyayı okumak için.
+# - pandas: Demo sırasında detection sonuçlarını tablo olarak göstermek için.
+
+ultralytics>=8.3.0
+opencv-python>=4.9.0
+streamlit>=1.32.0
+numpy>=1.26.0
+Pillow>=10.0.0
+pandas>=2.0.0
