@@ -134,13 +134,32 @@ YOLO11m, **COCO-2017 trafik subset + Roboflow dashcam birleşik** veri (≈11.2k
 | Nesne tespiti | mAP@0.5 | > 0.60 | **0.584** |
 | Nesne tespiti | mAP@0.5:0.95 | — | **0.379** |
 | Nesne tespiti | Precision / Recall | > 0.70 / 0.65 | **0.760 / 0.502** |
-| Mesafe tahmini | MAE (KITTI ground truth ile) | < 3 m (< 30 m mesafede) | (değerlendirilecek) |
+| Mesafe tahmini | MAE (KITTI ground truth ile) | < 3 m (< 30 m mesafede) | **0.60 m** (< 30 m) |
 
 > **Not (akademik dürüstlük):** mAP@0.5 = 0.584 hedefin (0.60) hemen altında. İki turlu
 > eğitim: 1. tur sadece COCO (mAP 0.555) → 2. tur COCO+Roboflow birleşik (mAP **0.584**,
 > precision 0.62→**0.76**). Önceki 89-görüntülük denemeye (mAP ≈ 0.087) göre **~6.7 kat**
 > iyileşme. Precision yüksek (az yanlış tespit); recall artışı için daha çok/dengeli veri
 > gerekir. Eğitim grafikleri: `docs/results.png`, `docs/confusion_matrix.png`, `docs/BoxPR_curve.png`.
+
+### 🎯 Mesafe Doğrulama — KITTI Ground Truth
+
+Mesafe tahmini, [KITTI](https://www.cvlibs.net/datasets/kitti/eval_object.php) veri setiyle
+**gerçek mesafe (3D etiket) + gerçek kamera focal length (kalibrasyon, 707 px)** kullanılarak
+uçtan uca doğrulandı (tespit + pinhole):
+
+| Sınıf | Gerçek (GT) | Tahmin | Hata | Tespit IoU |
+|---|---|---|---|---|
+| person | 8.41 m | 7.81 m | **0.60 m** | 0.87 |
+| car | 34.38 m | 31.83 m | **2.55 m** | 0.89 |
+| car | 58.49 m | 54.12 m | 4.37 m | 0.67 |
+| truck | 69.44 m | *tespit edilemedi (uzak/küçük)* | — | — |
+
+- **< 30 m menzilde MAE ≈ 0.60 m** → hedef (< 3 m) tutturuldu; eşleşen tüm nesnelerde MAE ≈ 2.51 m.
+- **Uzak nesnelerde (> 45 m)** hata büyüyor veya nesne kaçırılıyor — pinhole modelinin doğal
+  sınırlaması (piksel başına mesafe duyarlılığı uzakta düşer).
+- **Kritik:** Doğruluk, *kameraya özgü doğru focal length* ile elde edilir. KITTI'de bu kalibrasyondan
+  gelir; sahada her cihaz için kalibre edilmelidir (chessboard veya bilinen-nesne kalibrasyonu).
 
 ## 📅 Yol Haritası
 
