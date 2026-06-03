@@ -495,15 +495,15 @@ def main():
     add_metric_cards_slide(
         prs,
         title="Sayısal Sonuçlar",
-        eyebrow="Sonuçlar · YOLO11m fine-tune (COCO 7-sınıf)",
+        eyebrow="Sonuçlar · YOLO11m fine-tune (COCO + Roboflow birleşik)",
         metrics=[
-            ("0.555", "mAP@0.5", "epoch 26 / 50"),
-            ("0.62", "Precision", "Recall: 0.54"),
-            ("6.4x", "İyileşme", "eski 0.087'ye karşı"),
+            ("0.584", "mAP@0.5", "epoch 17 / 20"),
+            ("0.76", "Precision", "Recall: 0.50"),
+            ("6.7x", "İyileşme", "eski 0.087'ye karşı"),
         ],
-        footnote="• YOLO11m (20M parametre) — T4 GPU'da fine-tune edildi\n"
+        footnote="• YOLO11m (20M parametre) — birleşik ~13k görüntü, T4 GPU\n"
                  "• 7 sınıf: person, bicycle, car, motorcycle, bus, truck, traffic light\n"
-                 "• 4 aşamalı pinhole kalibrasyon ile çözünürlük bağımsız mesafe ölçümü",
+                 "• 2 turlu eğitim: COCO (0.555) → COCO+Roboflow (0.584), precision 0.62→0.76",
     )
 
     # 12 — Sınırlamalar
@@ -512,7 +512,7 @@ def main():
         title="Sınırlamalar",
         eyebrow="Akademik dürüstlük",
         bullets=[
-            "mAP@0.5 = 0.555 — hedefin (0.60) biraz altında, ek veriyle artırılabilir",
+            "mAP@0.5 = 0.584 — hedefin (0.60) hemen altında, ek/dengeli veriyle artar",
             "Adaptif yükseklik bbox aspect-ratio'sundan tahmin (heuristik)",
             "Gece / yağmur / pus koşullarında tespit doğruluğu düşer",
             "Çok uzak nesnelerde (50m+) pinhole hassasiyeti azalır",

@@ -126,21 +126,21 @@ yola taşan gerçek nesneler korunur.
 
 ## 📊 Değerlendirme Metrikleri
 
-YOLO11m, COCO-2017 7-sınıf subset (2500 train / 500 val) üzerinde Google Colab
-T4 GPU'da fine-tune edildi (50 epoch, en iyi sonuç epoch 26).
+YOLO11m, **COCO-2017 trafik subset + Roboflow dashcam birleşik** veri (≈11.2k train /
+1.7k val, 7 sınıf) üzerinde Google Colab T4 GPU'da fine-tune edildi (20 epoch, en iyi epoch 17).
 
-| Görev | Metrik | Hedef | Gerçekleşen (1. tur, sadece COCO) |
+| Görev | Metrik | Hedef | Gerçekleşen (birleşik veri) |
 |---|---|---|---|
-| Nesne tespiti | mAP@0.5 | > 0.60 | **0.555** |
-| Nesne tespiti | mAP@0.5:0.95 | — | **0.344** |
-| Nesne tespiti | Precision / Recall | > 0.70 / 0.65 | **0.617 / 0.542** |
+| Nesne tespiti | mAP@0.5 | > 0.60 | **0.584** |
+| Nesne tespiti | mAP@0.5:0.95 | — | **0.379** |
+| Nesne tespiti | Precision / Recall | > 0.70 / 0.65 | **0.760 / 0.502** |
 | Mesafe tahmini | MAE (KITTI ground truth ile) | < 3 m (< 30 m mesafede) | (değerlendirilecek) |
 
-> **Not (akademik dürüstlük):** mAP@0.5 = 0.555 hedefin (0.60) biraz altında ama
-> önceki 89-görüntülük denemeye (mAP ≈ 0.087) göre **~6.4 kat** iyileşme. Roboflow
-> dashcam verisiyle birleşik (~13k görüntü) 2. tur eğitimi araç sınıflarını daha da
-> güçlendirmek üzere planlandı (GPU kotası nedeniyle bu sürümde 1. tur modeli kullanıldı).
-> Eğitim grafikleri: `docs/results.png`, `docs/confusion_matrix.png`.
+> **Not (akademik dürüstlük):** mAP@0.5 = 0.584 hedefin (0.60) hemen altında. İki turlu
+> eğitim: 1. tur sadece COCO (mAP 0.555) → 2. tur COCO+Roboflow birleşik (mAP **0.584**,
+> precision 0.62→**0.76**). Önceki 89-görüntülük denemeye (mAP ≈ 0.087) göre **~6.7 kat**
+> iyileşme. Precision yüksek (az yanlış tespit); recall artışı için daha çok/dengeli veri
+> gerekir. Eğitim grafikleri: `docs/results.png`, `docs/confusion_matrix.png`, `docs/BoxPR_curve.png`.
 
 ## 📅 Yol Haritası
 
