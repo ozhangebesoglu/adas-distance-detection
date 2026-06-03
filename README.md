@@ -6,6 +6,8 @@
 - Özhan Gebeşoğlu — 23430070056
 - Seyit Can Göroğlu
 
+📄 **Detaylı proje raporu:** [docs/RAPOR.md](docs/RAPOR.md) — yöntem, eğitim metrikleri, KITTI doğrulaması, grafikler ve sınırlamalar.
+
 ---
 
 ## 📌 Problem Tanımı
