@@ -16,6 +16,9 @@ data/labels/
 .playwright-mcp/
 *.zip
 
+# Yerel iç belge — GitHub'a atılmaz (Gözcü Mobil ürünleşme notu)
+docs/PRODUCTION_ROADMAP.md
+
 # Kazara oluşmuş boş/geçici dosyalar (shell misfire)
 /10000
 /=8.3.0

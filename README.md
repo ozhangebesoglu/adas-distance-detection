@@ -17,12 +17,6 @@ Bu proje, dashcam (sürüş kamerası) görüntüsünden:
 2. Tespit edilen her nesnenin **kameraya uzaklığını** tahmin eder (monocular distance estimation)
 3. 5 metreden yakın nesneler için **görsel uyarı** üretir
 
-## 🎯 Motivasyon
-
-Şu anda **Gözcü Mobil Bilgi ve İletişim Teknolojileri** firmasında part-time yazılım tasarımcısı olarak GPS/IoT tabanlı filo takip sistemleri geliştirmekteyim. Firma yeni nesil ürün olarak **kameralı takip cihazı** üzerinde çalışmakta; bu proje o ürünün **yazılım modülü prototipidir**.
-
-Akademik gereksinim + endüstri ihtiyacı bir arada karşılanmaktadır.
-
 ## 🛠️ Teknik Yığın
 
 | Katman | Teknoloji | Neden? |
