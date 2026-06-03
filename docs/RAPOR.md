@@ -2,7 +2,7 @@
 
 **Ders:** Dijital Görüntü Çözümleme · 2025–2026 Bahar Yarıyılı
 **Kurum:** Mersin Üniversitesi, Erdemli Uygulamalı Teknoloji ve İşletmecilik Yüksekokulu (UTBYO) — Bilişim Sistemleri ve Teknolojileri
-**Ekip:** Özhan Gebeşoğlu (23430070056), Seyit Can Göroğlu
+**Ekip:** Özhan Gebeşoğlu (23430070056), Seyit Can Göroğlu (23430070044)
 **Lisans:** GPL-3.0
 **Teknik yığın:** YOLO11m · pinhole monoküler mesafe modeli · Streamlit
 

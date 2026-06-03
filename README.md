@@ -4,7 +4,7 @@
 
 **Ekip:**
 - Özhan Gebeşoğlu — 23430070056
-- Seyit Can Göroğlu
+- Seyit Can Göroğlu — 23430070044
 
 📄 **Detaylı proje raporu:** [docs/RAPOR.md](docs/RAPOR.md) — yöntem, eğitim metrikleri, KITTI doğrulaması, grafikler ve sınırlamalar.
 
