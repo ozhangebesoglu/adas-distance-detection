@@ -177,10 +177,11 @@ uçtan uca doğrulandı (tespit + pinhole):
 
 ## 🔭 Gelecek Çalışma
 
-1. **Birleşik veri 2. turu** — COCO + Roboflow (~13k görüntü) ile yeniden eğitim (GPU kotası bekleniyor)
+1. **Recall ve sınıf dengesi** — daha çok/dengeli veri (özellikle bicycle, traffic light) ile duyarlılığı (0.50) artırma
 2. **MiDaS karşılaştırması** — monoküler depth estimation modeliyle pinhole yöntemini karşılaştır
-3. **Video desteği** — sadece görüntü değil, mp4 dosyası yükleme
+3. **Video desteği** — sadece görüntü değil, mp4 dosyası yükleme + nesne takibi
 4. **Hız tahmini** — ardışık framelerde mesafe değişiminden göreli hız
+5. **Edge dağıtım** — küçük model varyantı + INT8 quantization ile gerçek-zaman
 
 ## 📚 Referanslar
 
